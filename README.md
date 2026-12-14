@@ -42,7 +42,7 @@ prism models/handcrafted/BigMec.prism models/handcrafted/BigMec.props -const N=1
 
 ## Sources
 
-The models are taken from the benchmark collection at
+The models in `models/real/` and `models/handcrafted/` are taken from the benchmark collection at
 <https://github.com/MWeininger/Algorithms-For-Stochastic-Games> (MIT License, see `LICENSE`).
 
 - cdmsn, cloud, mdsm, team-form, charlton, dice and adt are distributed with PRISM-games 3
@@ -52,13 +52,16 @@ The models are taken from the benchmark collection at
 - BigMec, ManyMecs and dice50MEC are handcrafted models with end components.
   dice50MEC prepends the dice model with a single end component.
 
-### MDP benchmarks
+### `models/mdp/` (MDP benchmarks)
 
 The MDP benchmarks are from the Quantitative Verification Benchmark Set (QVBS),
-<https://qcomp.org/benchmarks/>. We used the models in the folder `qcomp/benchmarks/mdp/`
-of the replication package by T. Quatmann, doi:[10.5281/zenodo.7695316](https://doi.org/10.5281/zenodo.7695316),
-namely consensus, csma, firewire, firewire_abst, firewire_dl, ij, pacman, philosophers-mdp,
+<https://qcomp.org/benchmarks/>, copied from <https://github.com/ahartmanns/qcomp>
+(folder `benchmarks/mdp/`, without the JANI files) under the
+[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
+The models are consensus, csma, firewire, firewire_abst, firewire_dl, ij, pacman, philosophers-mdp,
 pnueli-zuck, rabin, wlan, wlan_dl, zeroconf and zeroconf_dl.
-They are not copied here, please obtain them from the sources above.
+Each folder contains an `index.json` with the original authors, references and parameters.
+The same models are also part of the replication package by T. Quatmann,
+doi:[10.5281/zenodo.7695316](https://doi.org/10.5281/zenodo.7695316).
 
 Please cite the original sources when using these models.
